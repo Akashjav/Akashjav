@@ -16,7 +16,7 @@ I'm a final-year computer science student who enjoys backend work: Java, object-
 
 <p align="center">
   <a href="https://github.com/Akashjav/Frontend-Grad"><img src="./card-grad.svg" width="49%" alt="Grad Alumni Chat: connects students with alumni through web chat. Built with React and FastAPI."></a>
-  <img src="./card-kaeyaskee.svg" width="49%" alt="KAEYASKEE: online store for RC cars and toys. Built with React, Tailwind CSS and Supabase.">
+  <a href="https://kaeyaskee.com/"><img src="./card-kaeyaskee.svg" width="49%" alt="KAEYASKEE: online store for RC cars and toys. Built with React, Tailwind CSS and Supabase."></a>
   <a href="https://akash-portfolio-omega-lime.vercel.app/"><img src="./card-portfolio.svg" width="49%" alt="Portfolio: my iOS-inspired personal site."></a>
   <img src="./card-learning.svg" width="49%" alt="Right now: learning Gen AI and open to entry-level roles.">
 </p>
@@ -30,7 +30,7 @@ I'm a final-year computer science student who enjoys backend work: Java, object-
 - Interface designed in Figma
 - Selected among the top 500 teams in Niral Thiruvizha
 
-**KAEYASKEE**
+**KAEYASKEE** · [Live site](https://kaeyaskee.com/)
 - Product browsing, cart, wishlist, user login and Razorpay checkout
 - Admin dashboard for products, orders, customers and inventory
 
